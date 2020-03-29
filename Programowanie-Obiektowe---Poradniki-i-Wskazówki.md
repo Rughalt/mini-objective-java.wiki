@@ -1,0 +1,1 @@
+Jak utworzyć projekt do rozwiązania zadań punktowanych
