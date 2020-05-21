@@ -28,6 +28,7 @@ elementFromList.stream().forEach(elem -> System.out.println(elem))
 
 ### Mapy (`Map`)
 Przykłady typów: `HashMap`
+
 Mapy w Javie to struktury pozwalające na przechowywanie danych w układzie Klucz-Wartość. Pozwala to na szybkie dostanie się do odpowiedniej wartości, bez konieczności przeglądania całego zbioru - zasadniczo czas podstawowych operacji jest w mapach stały.
 
 ## Wykorzystanie praktyczne
