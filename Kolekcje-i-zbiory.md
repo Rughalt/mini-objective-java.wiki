@@ -1,7 +1,11 @@
 # Kolekcje i zbiory
 Kolekcje i zbiory to jedne z najczęściej wykorzystywanych typów w Javi, jak i najpowszechniejszy typ generyczny używany przez programistów. W przeciwieństwie do tablic (`array`) które nie zmieniają swojej wielkosci, kolekcje takie jak Listy (`list`), zbiory (`set`) czy mapy (`map`) pozwalają na łatwe dodawanie i usuwanie elementów - z czego każda z nich spełnia inną rolę.
 
-## Listy (`List`)
+## Kolekcje i zbiory w Java
+### Podstawowe własności kolekcji
+
+
+### Listy (`List`)
 Przykłady typów: `LinkedList`, `ArrayList`
 
 Listy to najprostsze z kolekcji. Lista zawiera obiekty danego typu, i pozwala na dodawanie elementów do siebie oraz ich usuwanie. Pozwalają także na dostęp do elementów oraz operacje strumieniowe na elementach. Co ważne, do listy można wielokrotnie dodać ten sam obiekt, i pojawi się o w liście wielokrotnie.
@@ -21,3 +25,10 @@ String elementFromList = stringList.get(0);
 elementFromList.stream().forEach(elem -> System.out.println(elem))
 
 ```
+
+### Mapy (`Map`)
+Przykłady typów: `HashMap`
+Mapy w Javie to struktury pozwalające na przechowywanie danych w układzie Klucz-Wartość. Pozwala to na szybkie dostanie się do odpowiedniej wartości, bez konieczności przeglądania całego zbioru - zasadniczo czas podstawowych operacji jest w mapach stały.
+
+## Wykorzystanie praktyczne
+### Pamięć podręczna (Cache)
