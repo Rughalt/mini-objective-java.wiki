@@ -29,7 +29,12 @@ elementFromList.stream().forEach(elem -> System.out.println(elem))
 ### Mapy (`Map`)
 Przykłady typów: `HashMap`
 
-Mapy w Javie to struktury pozwalające na przechowywanie danych w układzie Klucz-Wartość. Pozwala to na szybkie dostanie się do odpowiedniej wartości, bez konieczności przeglądania całego zbioru - zasadniczo czas podstawowych operacji jest w mapach stały.
+Mapy w Javie to struktury pozwalające na przechowywanie danych w układzie Klucz-Wartość. Pozwala to na szybkie dostanie się do odpowiedniej wartości, bez konieczności przeglądania całego zbioru - zasadniczo czas podstawowych operacji jest w mapach stały. Dodatkowo, `HashMap` jest typem nieposortowanym - nie zachowuje on kolejności elementów.
+
+### Zbiory (`Set`)
+Przykład typu: `HashSet`
+
+Zbiory z idei przypominają listy, z tą różnicą że element może w nich występować *raz*. Podobnie jak HashMap, HashSet nie zachowuje kolejności elementów dodanych do niego (ciekawostką jest, że HashSet jest zaimplementowany przy użyciu HashMap).
 
 ## Wykorzystanie praktyczne
 ### Pamięć podręczna (Cache)
