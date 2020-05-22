@@ -12,18 +12,21 @@ Listy to najprostsze z kolekcji. Lista zawiera obiekty danego typu, i pozwala na
 
 ```java
 // Deklaracja listy przechowującej obiekty typu string
-List<String> stringList = new ArrayList<String>(); 
+List<String> stringList = new ArrayList<String>();
 
 // Dodawanie elementów do listy
 stringList.add("Element 1");
 stringList.add("Element 2");
+stringList.add("Element 4");
+stringList.add("Element 5");
+stringList.add("Element 6");
 
 // Pobieranie elementu z listy
 String elementFromList = stringList.get(0);
+System.out.println(elementFromList);
 
 // Operacje strumieniowe (uwaga na wyrażenie lambda!)
-elementFromList.stream().forEach(elem -> System.out.println(elem))
-
+stringList.forEach(System.out::println);
 ```
 
 ### Mapy (`Map`)
@@ -31,10 +34,44 @@ Przykłady typów: `HashMap`
 
 Mapy w Javie to struktury pozwalające na przechowywanie danych w układzie Klucz-Wartość. Pozwala to na szybkie dostanie się do odpowiedniej wartości, bez konieczności przeglądania całego zbioru - zasadniczo czas podstawowych operacji jest w mapach stały. Dodatkowo, `HashMap` jest typem nieposortowanym - nie zachowuje on kolejności elementów.
 
+```java
+// Deklaracja mapy przechowującej obiekty typu Integer z kluczem typu String
+Map<String,Integer> stringToIntegetMap = new HashMap<>();
+
+// Dodawanie elementów do mapy
+stringToIntegetMap.put("Element 1",1);
+stringToIntegetMap.put("Element 2",2);
+stringToIntegetMap.put("Element 4",3);
+stringToIntegetMap.put("Element 5",4);
+stringToIntegetMap.put("Element 6",5);
+
+// Pobieranie elementu z mapy
+Integer elementFromMap = stringToIntegetMap.get("Element 4");
+System.out.println("Element pod kluczem 'Element 4': " + elementFromMap);
+
+// Operacje strumieniowe (uwaga na wyrażenie lambda!)
+stringToIntegetMap.forEach((k, v) -> System.out.printf("Key: %s, Value %s\n", k, v));
+```
+
 ### Zbiory (`Set`)
 Przykład typu: `HashSet`
 
 Zbiory z idei przypominają listy, z tą różnicą że element może w nich występować *raz*. Podobnie jak HashMap, HashSet nie zachowuje kolejności elementów dodanych do niego (ciekawostką jest, że HashSet jest zaimplementowany przy użyciu HashMap).
+
+```java
+// Deklaracja zbioru przechowującej obiekty typu string
+Set<String> stringSet = new HashSet<String>();
+
+// Dodawanie elementów do zbioru
+stringSet.add("Element 1");
+stringSet.add("Element 4");
+stringSet.add("Element 2");
+stringSet.add("Element 5");
+stringSet.add("Element 90");
+
+// Operacje strumieniowe (uwaga na wyrażenie lambda!)
+stringSet.forEach(System.out::println);
+```
 
 ## Wykorzystanie praktyczne
 ### Pamięć podręczna (Cache)
