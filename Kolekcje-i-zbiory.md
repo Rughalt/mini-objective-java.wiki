@@ -29,6 +29,16 @@ System.out.println(elementFromList);
 stringList.forEach(System.out::println);
 ```
 
+```
+/Library/Java/JavaVirtualMachines/openjdk-11.0.2.jdk/Contents/Home/bin/java...
+Element 1
+Element 1
+Element 2
+Element 4
+Element 5
+Element 6
+```
+
 ### Mapy (`Map`)
 Przykłady typów: `HashMap`
 
@@ -52,7 +62,15 @@ System.out.println("Element pod kluczem 'Element 4': " + elementFromMap);
 // Operacje strumieniowe (uwaga na wyrażenie lambda!)
 stringToIntegetMap.forEach((k, v) -> System.out.printf("Key: %s, Value %s\n", k, v));
 ```
-
+```
+/Library/Java/JavaVirtualMachines/openjdk-11.0.2.jdk/Contents/Home/bin/java...
+Element pod kluczem 'Element 4': 3
+Key: Element 1, Value 1
+Key: Element 2, Value 2
+Key: Element 5, Value 4
+Key: Element 4, Value 3
+Key: Element 6, Value 5
+```
 ### Zbiory (`Set`)
 Przykład typu: `HashSet`
 
@@ -72,7 +90,14 @@ stringSet.add("Element 90");
 // Operacje strumieniowe (uwaga na wyrażenie lambda!)
 stringSet.forEach(System.out::println);
 ```
-
+```
+/Library/Java/JavaVirtualMachines/openjdk-11.0.2.jdk/Contents/Home/bin/java...
+Element 1
+Element 2
+Element 5
+Element 4
+Element 90
+```
 ## Wykorzystanie praktyczne
 ### Pamięć podręczna (Cache)
 Jednym z dobrych (choć nie zawsze poprawnych z punktu widzenia architektonicznego aplikacji - ale to jest poza zakresem tego opisu) przykładów wykorzystania kolekcji są mechanizmy pamięci podręcznej.
