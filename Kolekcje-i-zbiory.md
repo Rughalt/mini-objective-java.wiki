@@ -110,8 +110,8 @@ Dobrym rozwiązaniem w takim wypadku jest zastosowanie pamięci podręcznej (cac
 /***
 * Pobiera daną z bazy, często używane.
 */
-public void getDataById(Integer id) {
-    someRepository.findOneById(id) // Zajmuje bardzo dużo czasu...
+public DataClass getDataById(Integer id) {
+    return someRepository.findOneById(id) // Zajmuje bardzo dużo czasu...
 }
 ```
 
