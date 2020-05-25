@@ -104,4 +104,4 @@ Jednym z dobrych (choć nie zawsze poprawnych z punktu widzenia architektoniczne
 
 Wyobraźmy sobie sytuację - posiadamy żródło danych które jest powolne, niewiele się zmienia, ale często wykonujemy do niego podobne zapytania. 
 
-Dobrym rozwiązaniem w takim wypadku jest zastosowanie pamięci podręcznej (cacheing) - która będzie pobierała dane ze źródła tylko wtedy kiedy to będzie potrzebne. Mechanizm taki można łatwo oprzeć o mapy (a dokładniej typ `HashMap`).
+Dobrym rozwiązaniem w takim wypadku jest zastosowanie pamięci podręcznej (cacheing) - która będzie pobierała dane ze źródła tylko wtedy kiedy to będzie potrzebne. Mechanizm taki można łatwo oprzeć o mapy (a dokładniej typ `HashMap`). Załóżmy więc przykład
