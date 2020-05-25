@@ -104,4 +104,28 @@ Jednym z dobrych (choć nie zawsze poprawnych z punktu widzenia architektoniczne
 
 Wyobraźmy sobie sytuację - posiadamy żródło danych które jest powolne, niewiele się zmienia, ale często wykonujemy do niego podobne zapytania. 
 
-Dobrym rozwiązaniem w takim wypadku jest zastosowanie pamięci podręcznej (cacheing) - która będzie pobierała dane ze źródła tylko wtedy kiedy to będzie potrzebne. Mechanizm taki można łatwo oprzeć o mapy (a dokładniej typ `HashMap`). Załóżmy więc przykład
+Dobrym rozwiązaniem w takim wypadku jest zastosowanie pamięci podręcznej (cacheing) - która będzie pobierała dane ze źródła tylko wtedy kiedy to będzie potrzebne. Mechanizm taki można łatwo oprzeć o mapy (a dokładniej typ `HashMap`). Załóżmy więc przykład funkcji `getDataById(Integer id)`:
+
+```java
+/***
+* Pobiera daną z bazy, często używane.
+*/
+public void getDataById(Integer id) {
+    someRepository.findOneById(id) // Zajmuje bardzo dużo czasu...
+}
+```
+
+Jeżeli wiemy, że a) często wykorzystujemy funkcję żeby dostać się do podobnych danych, z różnych miejsc i b) mamy wystarczająca ilość pamięci w systemie aby przechowywać dane - możemy przepisać funckję tak aby zrobić prosty mechanizm cacheowania:
+
+```java
+HashMap<Integer, DataClass> dataCache = new HashMap<>();
+
+/***
+* Pobiera daną z bazy, często używane. Pobiera daną tylko za pierwszym razem dla danego id.
+*/
+public DataClass getDataById(Integer id) {
+    if (!dataCache.containsKey(id))
+        dataCache.put(id, someRepository.findOneById(id))
+    return dataCache.get(id);
+}
+```
